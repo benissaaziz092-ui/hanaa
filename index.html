@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>꧁༺ عَـزِيـز ❤️ هَـنَـاء ༻꧂</title>
+    <!-- استدعاء Tailwind CSS للتنسيق المتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- خطوط عربية فنية مزخرفة (Amiri, Aref Ruqaa, Cairo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                        serif: ['Amiri', 'serif'],
+                        fancy: ['Aref Ruqaa', 'serif'],
+                    },
+                    colors: {
+                        cream: '#fdf2f8',       /* روز فاتح جداً للخلفية */
+                        blush: '#fce7f3',       /* روز ناعم للبطاقات */
+                        roseSoft: '#fbcfe8',    /* روز فاتح للحدود والتفاصيل */
+                        roseBright: '#f472b6',  /* روز مشرق للأيقونات */
+                        roseGold: '#be185d',    /* روز متوسط/غامق */
+                        burgundy: '#9d174d',    /* روز غامق أساسي */
+                        deepRose: '#831843',    /* روز غامق عميق للظلال والنصوص */
+                        deepText: '#500724',    /* لون النص الداكن المقروء */
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تنسيقات مخصصة للحركات الناعمة والقلوب المتطايرة بالروز الفاتح والغامق */
+        body {
+            background-color: #fdf2f8;
+            color: #500724;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(244, 114, 182, 0.45);
+        }
+
+        /* حركة القلوب الخفيفة في الخلفية */
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) scale(0.6) rotate(0deg);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.65;
+            }
+            80% {
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-15vh) scale(1.1) rotate(25deg);
+                opacity: 0;
+            }
+        }
+
+        .floating-heart {
+            position: fixed;
+            bottom: -40px;
+            pointer-events: none;
+            z-index: 0;
+            animation: floatUp linear infinite;
+        }
+
+        /* حركة نبض القلب */
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.14); }
+            45% { transform: scale(0.98); }
+            65% { transform: scale(1.09); }
+        }
+
+        .animate-heartbeat {
+            animation: heartbeat 2s infinite ease-in-out;
+        }
+
+        /* اهتزاز عند إدخال كلمة سر خاطئة */
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-8px); }
+            40%, 80% { transform: translateX(8px); }
+        }
+
+        .animate-shake {
+            animation: shake 0.45s ease-in-out;
+        }
+
+        /* أنيميشن القلب اللي يكبر وينفجر */
+        @keyframes heartSwellExplode {
+            0% {
+                transform: scale(0.4);
+                opacity: 0;
+                filter: drop-shadow(0 0 10px rgba(244, 114, 182, 0.6));
+            }
+            25% {
+                transform: scale(1.15);
+                opacity: 1;
+                filter: drop-shadow(0 0 25px rgba(190, 24, 93, 0.8));
+            }
+            45% {
+                transform: scale(0.95);
+            }
+            70% {
+                transform: scale(1.65);
+                opacity: 1;
+                filter: drop-shadow(0 0 45px rgba(244, 114, 182, 1));
+            }
+            88% {
+                transform: scale(2.4);
+                opacity: 0.85;
+            }
+            100% {
+                transform: scale(3.5);
+                opacity: 0;
+            }
+        }
+
+        .heart-explode-anim {
+            animation: heartSwellExplode 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* ظهور كلمة ✨️عَـنِـيـاااااا✨️ بتوهج رومنسي */
+        @keyframes revealAynaya {
+            0% {
+                transform: scale(0.3) translateY(20px);
+                opacity: 0;
+                filter: blur(8px);
+            }
+            40% {
+                transform: scale(1.12) translateY(0);
+                opacity: 1;
+                filter: blur(0px);
+            }
+            70% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1.04);
+                opacity: 1;
+            }
+        }
+
+        .reveal-text-anim {
+            animation: revealAynaya 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* موجة صدمة وردية عند الانفجار */
+        @keyframes shockwave {
+            0% {
+                transform: scale(0.2);
+                opacity: 0.9;
+            }
+            100% {
+                transform: scale(4.5);
+                opacity: 0;
+            }
+        }
+
+        .shockwave-ring {
+            animation: shockwave 1.1s ease-out forwards;
+        }
+
+        /* حركة الفازا المتوهجة اللي تجمع عَـزِيـز وهَـنَـاء */
+        @keyframes pulseGlow {
+            0%, 100% {
+                box-shadow: 0 0 25px rgba(244, 114, 182, 0.35), inset 0 0 15px rgba(251, 207, 232, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 45px rgba(190, 24, 93, 0.55), inset 0 0 25px rgba(244, 114, 182, 0.5);
+            }
+        }
+
+        .faza-crest {
+            animation: pulseGlow 3.5s infinite ease-in-out;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-6px) rotate(4deg); }
+        }
+
+        .animate-float-slow {
+            animation: floatSlow 3s ease-in-out infinite;
+        }
+
+        /* حركة موجات الصوت في مشغل الغناية */
+        @keyframes equalizer {
+            0%, 100% { height: 25%; }
+            50% { height: 100%; }
+        }
+
+        .eq-bar {
+            animation: equalizer 0.9s ease-in-out infinite;
+        }
+        .eq-paused .eq-bar {
+            animation-play-state: paused;
+            height: 25% !important;
+        }
+
+        .envelope-flap {
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            transform-origin: top;
+        }
+        .envelope-card:hover .envelope-flap {
+            transform: rotateX(25deg);
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fdf2f8;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #f472b6;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-roseSoft selection:text-deepRose min-h-screen relative">
+
+    <!-- حاوية القلوب العائمة في الخلفية -->
+    <div id="hearts-container" aria-hidden="true"></div>
+
+    <!-- ===================================================================== -->
+    <!-- شاشة انفجار القلب وظهور كلمة ✨️عَـنِـيـاااااا✨️ -->
+    <!-- ===================================================================== -->
+    <div id="explosion-overlay" class="fixed inset-0 z-50 hidden items-center justify-center bg-gradient-to-br from-deepRose via-burgundy to-roseGold overflow-hidden">
+        <!-- حاوية الشظايا والقلوب المتطايرة عند الانفجار -->
+        <canvas id="explosion-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+
+        <!-- موجة الانفجار الدائرية -->
+        <div id="shockwave-el" class="hidden absolute w-40 h-40 rounded-full border-4 border-roseSoft/80 pointer-events-none"></div>
+
+        <!-- القلب الكبير الذي يكبر ثم ينفجر -->
+        <div id="exploding-heart" class="relative z-10 flex items-center justify-center select-none">
+            <svg class="w-40 h-40 sm:w-52 sm:h-52 text-roseSoft drop-shadow-2xl" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+        </div>
+
+        <!-- الكلمة المضيئة التي تظهر بعد انفجار القلب -->
+        <div id="aynaya-reveal" class="hidden relative z-20 text-center px-4">
+            <div class="inline-block px-7 py-7 sm:px-12 sm:py-9 rounded-3xl bg-white/15 backdrop-blur-md border-2 border-roseSoft/60 shadow-[0_0_65px_rgba(251,207,232,0.75)]">
+                <p class="text-roseSoft text-sm sm:text-base font-fancy mb-2 tracking-wide">
+                    ★·.·´¯`·.·★ أَغْـلَـى مَـا عَـنْـدِي فِـي هَـالدُّنْـيَـا ★·.·´¯`·.·★
+                </p>
+                <h2 class="font-fancy text-5xl sm:text-7xl md:text-8xl text-white drop-shadow-[0_0_28px_rgba(244,114,182,1)] tracking-wide my-2">
+                    ✨️عَـنِـيـاااااا✨️
+                </h2>
+                <p class="font-serif text-white text-lg sm:text-2xl mt-3 font-bold">
+                    نُـور عَـيْـنِـي وَ رُوحِـي يَـا هَـنَـاء 💞
+                </p>
+                <p class="text-roseSoft text-xs sm:text-sm mt-2 font-bold">
+                    ꧁༺ عَـزِيـز ❤️ هَـنَـاء • 02 • 12 • 2026 ༻꧂
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- زر التخصيص (ثابت في الزاوية العلوية) -->
+    <div class="fixed top-4 left-4 z-40 flex items-center gap-2">
+        <button onclick="openCustomizeModal()" title="تعديل السيت"
+            class="glass-card p-3 rounded-full shadow-md text-burgundy hover:bg-blush transition-all duration-300 flex items-center gap-1.5 text-xs font-bold">
+            <span>⚙️</span>
+            <span class="hidden sm:inline">تَـعْـدِيـل ✨</span>
+        </button>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- شريط مشغل غناية الحب الرومنسية العائم (Floating Romantic Music Player) -->
+    <!-- ===================================================================== -->
+    <div id="music-player-bar" class="fixed bottom-3 left-1/2 -translate-x-1/2 z-40 w-[94%] max-w-xl glass-card rounded-full px-3.5 py-2.5 shadow-2xl border-2 border-roseBright/60 flex items-center justify-between gap-2 sm:gap-3 transition-all duration-300">
+        <!-- زر تشغيل / إيقاف -->
+        <button id="player-play-btn" onclick="toggleRomanticSong()" title="تشغيل / إيقاف الغناية"
+            class="w-10 h-10 rounded-full bg-gradient-to-tr from-deepRose via-burgundy to-roseBright text-white flex items-center justify-center shadow-md hover:scale-105 active:scale-95 transition-transform shrink-0 text-sm">
+            ▶️
+        </button>
+
+        <!-- اسم الغناية ومؤشر الموجات الصوتية -->
+        <div class="flex items-center gap-2.5 min-w-0 flex-1">
+            <!-- موجات صوتية متحركة -->
+            <div id="eq-visualizer" class="eq-paused flex items-end gap-0.5 h-5 w-5 shrink-0" aria-hidden="true">
+                <span class="eq-bar w-1 bg-burgundy rounded-full" style="animation-delay: 0s;"></span>
+                <span class="eq-bar w-1 bg-roseBright rounded-full" style="animation-delay: 0.2s;"></span>
+                <span class="eq-bar w-1 bg-deepRose rounded-full" style="animation-delay: 0.4s;"></span>
+                <span class="eq-bar w-1 bg-roseGold rounded-full" style="animation-delay: 0.15s;"></span>
+            </div>
+
+            <div class="min-w-0 flex-1">
+                <p id="song-title-display" class="text-xs sm:text-sm font-bold text-deepRose truncate">
+                    🎵 غُـنَـايَـة حُـبّ • عَـزِيـز & هَـنَـاء 💕
+                </p>
+                <p id="song-subtitle-display" class="text-[10px] sm:text-xs text-burgundy/80 font-semibold truncate">
+                    لَـحْـن بَـيَـانُـو رُومَـنْـسِـي (انْـزِل ▶️ بَـاش تَـسْـمَـع)
+                </p>
+            </div>
+        </div>
+
+        <!-- التحكم في مستوى الصوت -->
+        <div class="hidden sm:flex items-center gap-1.5 shrink-0">
+            <span class="text-xs text-burgundy">🔊</span>
+            <input id="volume-slider" type="range" min="0" max="1" step="0.05" value="0.7" oninput="updateSongVolume(this.value)"
+                class="w-16 accent-burgundy cursor-pointer h-1.5 bg-roseSoft rounded-lg">
+        </div>
+
+        <!-- زر اختيار غناية MP3 من الجهاز -->
+        <label for="mp3-file-input" title="اختيار غناية MP3 من جهازك"
+            class="cursor-pointer px-2.5 py-1.5 rounded-full bg-blush hover:bg-roseSoft text-burgundy border border-roseBright/50 text-[11px] font-bold flex items-center gap-1 shrink-0 transition-colors">
+            <span>📂</span>
+            <span class="hidden md:inline">بَـدِّل MP3</span>
+        </label>
+        <input type="file" id="mp3-file-input" accept="audio/*" class="hidden" onchange="handleCustomAudioUpload(event)">
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- 1. بوابة الدخول السرية (Lock Screen) -->
+    <!-- ===================================================================== -->
+    <section id="lock-screen" class="fixed inset-0 z-30 flex items-center justify-center p-4 bg-gradient-to-br from-deepRose via-burgundy to-roseGold transition-opacity duration-700">
+        <div id="lock-card" class="glass-card w-full max-w-md rounded-3xl p-7 sm:p-8 shadow-2xl text-center relative overflow-hidden border-2 border-roseSoft/75">
+            <!-- لمسة ديكور علوية -->
+            <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-tr from-burgundy to-roseBright flex items-center justify-center shadow-lg animate-heartbeat">
+                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+            </div>
+
+            <span class="inline-block px-3.5 py-1 rounded-full bg-blush text-burgundy text-xs font-bold mb-3 border border-roseSoft">
+                ★·.·´¯`·.·★ بْـلَاصَـة سْـبِـيـسِـيَـال لِـيكْ وَحْـدِكْ يَـا هَـنَـاء ✨ ★·.·´¯`·.·★
+            </span>
+
+            <h1 class="font-fancy text-3xl sm:text-4xl text-deepRose mb-2">
+                أَهْـلًـا بِـيكْ يَـا <span id="lock-her-name" class="text-burgundy">هَـنَـاء</span> 💞
+            </h1>
+
+            <p id="lock-question" class="text-xs sm:text-sm text-deepText/85 mb-6 leading-relaxed font-semibold">
+                بَـاش تَـدْخُـل لِـعَـالَـم عَـزِيـز وَ هَـنَـاء الصّْـغِـير، اُكْـتُـبْ كَـلِـمَـة السِّـرّ مْـتَـاعْـنَـا ❤️
+            </p>
+
+            <!-- حقل إدخال كلمة السر -->
+            <form onsubmit="handleUnlock(event)" class="space-y-4">
+                <div>
+                    <input type="text" id="passcode-input" autocomplete="off" placeholder="اُكْـتُـبْ التَّـارِيـخ السِّـرِّي هُـونِـي..."
+                        class="w-full text-center text-lg font-bold tracking-widest px-4 py-3.5 rounded-2xl bg-cream border-2 border-roseBright/60 focus:border-burgundy focus:outline-none transition-colors text-deepRose placeholder:text-roseGold/60 placeholder:font-normal placeholder:tracking-normal placeholder:text-sm">
+                </div>
+
+                <!-- تلميح لطيف مزخرف -->
+                <p class="text-xs text-burgundy font-bold">
+                    💡 تَـلْـمِـيـحْ : <span id="lock-hint">تَـارِيـخْ تَـعَـارُفْـنَـا 💖 (يَـوْمْ شَـهْـرْ عَـامْ)</span>
+                </p>
+
+                <!-- رسالة خطأ عند الحاجة -->
+                <p id="lock-error" class="text-xs text-red-600 font-bold hidden">
+                    مْمْمّ.. مَـشْ هَـاذَا التَّـارِيـخْ يَـا ✨️عَـنِـيـاااااا✨️، عَـاوِدْ جَـرِّبْ 🥺❤️
+                </p>
+
+                <button type="submit"
+                    class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-deepRose via-burgundy to-roseGold text-white font-bold text-sm sm:text-base shadow-lg hover:shadow-xl hover:opacity-95 active:scale-[0.98] transition-all duration-200 tracking-wide">
+                    ꧁༺ اُدْخُـلْ لِـقَـلْـبِـي 💌 ༻꧂
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 2. المحتوى الرئيسي للموقع (يظهر بعد فتح القفل وانفجار القلب) -->
+    <!-- ===================================================================== -->
+    <main id="main-content" class="hidden relative z-10 max-w-3xl mx-auto px-4 sm:px-6 pt-20 pb-28 space-y-14 opacity-0 transition-opacity duration-1000">
+
+        <!-- زر عائم لإعادة تشغيل أنيميشن انفجار القلب وكلمة ✨️عَـنِـيـاااااا✨️ -->
+        <button onclick="triggerHeartExplosion(false)" title="إعادة تشغيل انفجار القلب"
+            class="fixed bottom-20 right-4 sm:right-6 z-40 px-4 py-2.5 rounded-full bg-gradient-to-r from-deepRose to-roseGold text-white shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 transition-all duration-300 flex items-center gap-2 text-xs sm:text-sm font-bold border border-roseSoft/70">
+            <span class="animate-heartbeat text-base">💥</span>
+            <span>عَـاوِدْ الفَـازَا ✨</span>
+        </button>
+
+        <!-- القسم الترحيبي والعداد المباشر -->
+        <header class="text-center space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blush border border-roseSoft text-burgundy text-xs font-bold shadow-sm">
+                <span>🌹</span>
+                <span>★·.·´¯`·.·★ كُـلّ لَـحْـظَـة مْـعَـاكْ هِـيَـا عِـيـد ★·.·´¯`·.·★</span>
+            </div>
+
+            <h1 class="font-fancy text-4xl sm:text-6xl md:text-7xl text-deepRose leading-tight">
+                لِـيكْ إِنْـتِ يَـا <span id="hero-her-name" class="text-burgundy underline decoration-roseBright decoration-4 underline-offset-8">هَـنَـاء</span>..<br>
+                <span class="text-3xl sm:text-5xl text-roseGold mt-2 inline-block">✨️عَـنِـيـاااااا✨️</span>
+            </h1>
+
+            <!-- ===================================================================== -->
+            <!-- الفازا الرومنسية الخاصة: ꧁༺ عَـزِيـز ❤️ هَـنَـاء ༻꧂ -->
+            <!-- ===================================================================== -->
+            <div onclick="celebrateCoupleBadge(event)" role="button" tabindex="0" title="انزل هوني وشوف المفاجأة ✨"
+                class="faza-crest relative max-w-xl mx-auto rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-white/95 via-blush/90 to-roseSoft/80 border-2 border-roseBright/75 cursor-pointer select-none overflow-hidden transition-transform duration-300 hover:scale-[1.02] active:scale-[0.98]">
+
+                <!-- زخرفة زوايا ناعمة -->
+                <span class="absolute top-3 right-4 text-roseBright/80 text-lg animate-float-slow">🌸</span>
+                <span class="absolute top-3 left-4 text-roseBright/80 text-lg animate-float-slow" style="animation-delay: 1s;">✨</span>
+                <span class="absolute bottom-3 right-5 text-roseBright/80 text-base animate-float-slow" style="animation-delay: 1.5s;">💖</span>
+                <span class="absolute bottom-3 left-5 text-roseBright/80 text-base animate-float-slow" style="animation-delay: 0.5s;">🌹</span>
+
+                <p class="text-xs font-bold text-burgundy tracking-wider mb-3">
+                    ꧁༺ حْـكَـايَـة قَـلْـبِـيـنْ فِـي رُوحْ وَاحْـدَة ༻꧂
+                </p>
+
+                <!-- الأسماء متقابلة وبيناتهم قلب نابض ورمز اللانهاية -->
+                <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-5 my-2">
+                    <div class="px-5 py-2.5 rounded-2xl bg-white/95 border border-roseSoft shadow-sm">
+                        <span id="badge-his-name" class="font-fancy text-2xl sm:text-4xl text-deepRose tracking-wide">
+                            ꧁༺ عَـزِيـز
+                        </span>
+                    </div>
+
+                    <!-- القلب الأوسط المتوهج -->
+                    <div class="relative flex flex-col items-center justify-center">
+                        <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-tr from-deepRose via-burgundy to-roseBright flex items-center justify-center shadow-lg animate-heartbeat border-2 border-white">
+                            <span class="text-2xl sm:text-3xl">💞</span>
+                        </div>
+                        <span class="text-[11px] font-bold text-roseGold mt-1">∞ لِـلْـأَبَـدْ</span>
+                    </div>
+
+                    <div class="px-5 py-2.5 rounded-2xl bg-white/95 border border-roseSoft shadow-sm">
+                        <span id="badge-her-name" class="font-fancy text-2xl sm:text-4xl text-burgundy tracking-wide">
+                            هَـنَـاء ༻꧂
+                        </span>
+                    </div>
+                </div>
+
+                <p class="text-xs font-bold text-roseGold mt-2">
+                    ♡ 02 • 12 • 2026 ♡
+                </p>
+
+                <!-- همسة تفاعلية تتبدل كل ما تنزل على الفازا -->
+                <p id="couple-whisper" class="text-xs sm:text-sm text-deepText font-bold mt-3 bg-white/80 inline-block px-4 py-2 rounded-full border border-roseBright/50 transition-all shadow-sm">
+                    نْـحِـبِّـكْ بَـرْشَـا يَـا ✨️عَـنِـيـاااااا✨️ ❤️ (انْـزِلْ هُـونِـي)
+                </p>
+            </div>
+
+            <p id="hero-welcome-msg" class="text-sm sm:text-base text-deepText/90 max-w-xl mx-auto leading-relaxed font-semibold">
+                عْـمَـلْـتْـلِـكْ البْـلَاصَـة الصّْـغِـيرَة هَـاذِي بَـاشْ تَـبْـقَـى دِيمَـا تْـفَـكِّـرْكْ قَـدَّاشْ عَـزِيـزْ يْـحِـبِّـكْ، وَ قَـدَّاشْ وُجُـودِكْ فِـي حْـيَـاتِـي بَـدَّلْ كُـلّ شَـيّْ لِـلْـأَحْـسَـنْ. إِنْـتِ أَحْـلَـى صُـدْفَـة صَـارِتْـلِـي نْـهَـارْ 02/12/2026، وَ أَغْـلَـى حَـاجَـة نِـمْلِـكْـهَـا يَـا عَـنِـيـاااااا.
+            </p>
+
+            <!-- بطاقة عداد الحب -->
+            <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-xl max-w-xl mx-auto border-2 border-roseSoft">
+                <p class="text-xs sm:text-sm font-bold text-burgundy mb-4">
+                    ★·.·´¯`·.·★ مْـعَـا بْـعَـضْـنَـا مِـنْ نْـهَـارْ ★·.·´¯`·.·★
+                </p>
+                <div class="grid grid-cols-4 gap-2 sm:gap-4 text-center">
+                    <div class="bg-gradient-to-b from-blush to-white rounded-2xl p-3 shadow-sm border border-roseSoft">
+                        <span id="count-days" class="block text-2xl sm:text-3xl font-extrabold text-deepRose">0</span>
+                        <span class="text-xs text-burgundy font-bold">أَيَّـامْ</span>
+                    </div>
+                    <div class="bg-gradient-to-b from-blush to-white rounded-2xl p-3 shadow-sm border border-roseSoft">
+                        <span id="count-hours" class="block text-2xl sm:text-3xl font-extrabold text-deepRose">0</span>
+                        <span class="text-xs text-burgundy font-bold">سْـوَايِـعْ</span>
+                    </div>
+                    <div class="bg-gradient-to-b from-blush to-white rounded-2xl p-3 shadow-sm border border-roseSoft">
+                        <span id="count-minutes" class="block text-2xl sm:text-3xl font-extrabold text-deepRose">0</span>
+                        <span class="text-xs text-burgundy font-bold">دْقَـايِـقْ</span>
+                    </div>
+                    <div class="bg-gradient-to-b from-blush to-white rounded-2xl p-3 shadow-sm border border-roseSoft">
+                        <span id="count-seconds" class="block text-2xl sm:text-3xl font-extrabold text-roseGold">0</span>
+                        <span class="text-xs text-burgundy font-bold">ثْـوَانِـي</span>
+                    </div>
+                </div>
+                <p id="start-date-display" class="text-xs text-burgundy font-bold mt-4">
+                    ♡ بِـدَايَـة حْـكَـايِـتْـنَـا : 02 / 12 / 2026 ♡
+                </p>
+            </div>
+        </header>
+
+        <!-- قسم: خط الزمن لقصتنا (Our Story Timeline) -->
+        <section class="space-y-6">
+            <div class="text-center space-y-2">
+                <h2 class="font-fancy text-3xl sm:text-4xl text-deepRose">
+                    ꧁༺ مَـحَـطَّـاتْ مِـنْ قِـصَّـتْـنَـا 📖 ༻꧂
+                </h2>
+                <p class="text-xs sm:text-sm text-burgundy font-semibold">
+                    انْـزِلْ عْـلَـى كُـلّ مَـحَـطَّـة بَـاشْ تَـقْـرَا الذِّكْـرَى الِّـي مْـخَـبَّـايَـة فِـيـهَـا ✨
+                </p>
+            </div>
+
+            <div id="timeline-list" class="space-y-4">
+                <!-- يتم توليد البطاقات ديناميكياً عبر JavaScript -->
+            </div>
+        </section>
+
+        <!-- قسم: رسائل لوقت معين (اقراها وقت...) -->
+        <section class="space-y-6">
+            <div class="text-center space-y-2">
+                <h2 class="font-fancy text-3xl sm:text-4xl text-deepRose">
+                    ꧁༺ اِقْـرَاهَـا وَقْـتْ... 💌 ༻꧂
+                </h2>
+                <p class="text-xs sm:text-sm text-burgundy font-semibold">
+                    وَقْـتْ تِـحْـتَـاجْـنِـي وَلاَّ تْـحِـبّْ تْـحِـسّْ بِـيَّـا جَـنْـبِـكْ، اِخْـتَـارْ الظَّـرْفْ المْـنَـاسِـبْ 💖
+                </p>
+            </div>
+
+            <div id="envelopes-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <!-- يتم توليد الظروف ديناميكياً عبر JavaScript -->
+            </div>
+        </section>
+
+        <!-- قسم: أحلامنا الجاية (Our Future Bucket List) -->
+        <section class="glass-card rounded-3xl p-6 sm:p-8 shadow-xl space-y-6 border-2 border-roseSoft">
+            <div class="text-center space-y-2">
+                <h2 class="font-fancy text-3xl sm:text-4xl text-deepRose">
+                    ꧁༺ أَحْـلَامْـنَـا وَ حَـاجَـاتْ نْـحِـبّْ نَـعْـمِـلْـهَـا مْـعَـاكْ ✨ ༻꧂
+                </h2>
+                <p class="text-xs sm:text-sm text-burgundy font-semibold">
+                    تْـنَـجِّـمْ تْـزِيدْ أَيّْ أُمْنِـيَـة تْـحِـبّْ نْـعِـيشُـوهَـا مْـعَـا بْـعَـضْـنَـا فِـي المُـسْـتَـقْـبَـلْ 🌹
+                </p>
+            </div>
+
+            <!-- قائمة الأمنيات -->
+            <ul id="bucket-list" class="space-y-3">
+                <!-- يتم تعبئتها عبر JavaScript -->
+            </ul>
+
+            <!-- إضافة أمنية جديدة -->
+            <form onsubmit="addBucketItem(event)" class="flex flex-col sm:flex-row gap-2 pt-2">
+                <input type="text" id="new-wish-input" placeholder="اُكْـتُـبْ أُمْنِـيَـة جْـدِيدَة نْـحَـقِّـقُـوهَـا مْـعَـا بْـعَـضْـنَـا..."
+                    class="flex-1 px-4 py-3 rounded-2xl bg-white border border-roseBright/60 focus:border-burgundy focus:outline-none text-sm text-deepText">
+                <button type="submit"
+                    class="px-6 py-3 rounded-2xl bg-gradient-to-r from-deepRose to-burgundy text-white font-bold text-sm hover:opacity-95 transition-opacity shrink-0 shadow-md">
+                    زِيدْ لِـلِّـيسْـتْ +
+                </button>
+            </form>
+        </section>
+
+        <!-- تذييل الصفحة -->
+        <footer class="text-center space-y-3 pt-6 border-t border-roseSoft">
+            <p class="font-fancy text-2xl sm:text-3xl text-deepRose">
+                نْـحِـبِّـكْ بَـرْشَـا يَـا <span id="footer-her-name">هَـنَـاء</span> (✨️عَـنِـيـاااااا✨️)، الْـيُـومْ وَ غُـدْوَة وَ كُـلّ يُـومْ ❤️
+            </p>
+            <p class="text-xs sm:text-sm text-burgundy font-bold">
+                ꧁༺ حْـبِـيبِـكْ الِّـي يْـعَـشْـقِـكْ • <span id="footer-his-name">عَـزِيـز</span> ❤️ • 02 • 12 • 2026 ༻꧂
+            </p>
+        </footer>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- 3. نافذة قراءة الرسالة (Letter Modal) -->
+    <!-- ===================================================================== -->
+    <div id="letter-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-deepRose/60 backdrop-blur-sm">
+        <div class="bg-cream border-2 border-roseBright rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative transform transition-all">
+            <button onclick="closeLetterModal()" class="absolute top-4 left-4 w-9 h-9 rounded-full bg-blush text-burgundy flex items-center justify-center font-bold hover:bg-roseSoft transition-colors">
+                ✕
+            </button>
+
+            <div class="text-center mb-4">
+                <span id="modal-letter-icon" class="text-4xl block mb-2">💌</span>
+                <h3 id="modal-letter-title" class="font-fancy text-2xl sm:text-3xl text-deepRose">Title</h3>
+            </div>
+
+            <div class="bg-white rounded-2xl p-5 border border-roseSoft max-h-[60vh] overflow-y-auto shadow-inner">
+                <p id="modal-letter-body" class="text-deepText leading-relaxed text-sm sm:text-base whitespace-pre-line font-medium"></p>
+            </div>
+
+            <div class="mt-6 text-center">
+                <button onclick="closeLetterModal()" class="px-8 py-2.5 rounded-full bg-gradient-to-r from-deepRose to-burgundy text-white text-sm font-bold hover:opacity-90 transition-opacity shadow-md">
+                    سَـكِّـرْ الرِّسَـالَـة ❤️
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- 4. نافذة التخصيص السهلة (Customize Modal) -->
+    <!-- ===================================================================== -->
+    <div id="customize-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-deepRose/60 backdrop-blur-sm">
+        <div class="bg-cream rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto space-y-5 border-2 border-roseSoft">
+            <div class="flex items-center justify-between border-b border-roseSoft pb-3">
+                <h3 class="font-fancy text-2xl sm:text-3xl text-deepRose">تَـعْـدِيـل السِّـيتْ ⚙️</h3>
+                <button onclick="closeCustomizeModal()" class="w-9 h-9 rounded-full bg-blush text-burgundy flex items-center justify-center font-bold hover:bg-roseSoft">
+                    ✕
+                </button>
+            </div>
+
+            <p class="text-xs text-deepText bg-blush p-3 rounded-xl border border-roseSoft font-semibold">
+                بَدِّلِ الْمَعْلُومَاتْ هُـونِـي بَـاشْ يْـوَلِّـي السِّـيتْ سْـبِـيسِـيَـالْ لِـيكُـمْ بِـالضَّـبْطْ. كُـلّ شَـيّْ يِـتْـخَـبَّـى أُوتُـومَـاتِـيكِـيًّـا.
+            </p>
+
+            <form onsubmit="saveCustomization(event)" class="space-y-4 text-sm">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block font-bold text-deepRose mb-1">إِسْـمْـهَـا هِـيَـا</label>
+                        <input type="text" id="edit-her-name" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-roseBright/60 focus:border-burgundy focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-deepRose mb-1">إِسْـمِـكْ إِنْـتِ</label>
+                        <input type="text" id="edit-his-name" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-roseBright/60 focus:border-burgundy focus:outline-none">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block font-bold text-deepRose mb-1">كْـلِـمَـة السِّـرّْ</label>
+                        <input type="text" id="edit-passcode" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-roseBright/60 focus:border-burgundy focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-deepRose mb-1">تَـارِيـخْ تَـعَـارُفْـكُـمْ</label>
+                        <input type="date" id="edit-start-date" required class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-roseBright/60 focus:border-burgundy focus:outline-none">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block font-bold text-deepRose mb-1">تَـلْـمِـيـحْ كْـلِـمَـة السِّـرّْ</label>
+                    <input type="text" id="edit-hint" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-roseBright/60 focus:border-burgundy focus:outline-none">
+                </div>
+
+                <div>
+                    <label class="block font-bold text-deepRose mb-1">كْـلَامْ التَّـرْحِـيـبْ</label>
+                    <textarea id="edit-welcome-msg" rows="3" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-roseBright/60 focus:border-burgundy focus:outline-none"></textarea>
+                </div>
+
+                <div class="border-t border-roseSoft pt-3 space-y-3">
+                    <p class="font-bold text-deepRose">بَـدِّلْ رَسَـايِـلْ "اِقْـرَاهَـا وَقْـتْ..."</p>
+                    <div>
+                        <label class="block text-xs font-bold text-burgundy mb-1">1. وَقْـتْ تِـتْـوَحَّـشْـنِـي بَـرْشَـا</label>
+                        <textarea id="edit-letter-0" rows="2" class="w-full px-3 py-2 rounded-xl bg-white border border-roseBright/60 text-xs focus:border-burgundy focus:outline-none"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-burgundy mb-1">2. وَقْـتْ تْـكُـونْ مِـتْـقَـلْـقَـة شْـوَيَّـة</label>
+                        <textarea id="edit-letter-1" rows="2" class="w-full px-3 py-2 rounded-xl bg-white border border-roseBright/60 text-xs focus:border-burgundy focus:outline-none"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-burgundy mb-1">3. وَقْـتْ تْـحِـبّْ تَـضْـحَـكْ مِـنْ قَـلْـبِـكْ</label>
+                        <textarea id="edit-letter-2" rows="2" class="w-full px-3 py-2 rounded-xl bg-white border border-roseBright/60 text-xs focus:border-burgundy focus:outline-none"></textarea>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-roseSoft">
+                    <button type="button" onclick="resetToDefaults()" class="px-4 py-2.5 rounded-xl border border-roseBright text-burgundy text-xs font-bold hover:bg-blush">
+                        رَجَّـعْ الأَصْـلِـي
+                    </button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-deepRose to-burgundy text-white font-bold text-sm hover:opacity-95 shadow-md">
+                        خَـبِّـي التَّـعْـدِيـل ✨
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- إشعار منبثق صغير (Toast Notification) -->
+    <div id="toast" class="fixed bottom-5 left-5 z-50 bg-deepRose text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold shadow-xl border border-roseSoft/50 opacity-0 pointer-events-none transition-opacity duration-300">
+        تْـخَـبَّـى بِـالْـحُـبّْ ❤️
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- المنطق البرمجي والتفاعلات (JavaScript) -->
+    <!-- ===================================================================== -->
+    <script>
+        // البيانات الافتراضية للموقع بالكتيبة المزخرفة والتونسي الرومنسي
+        const DEFAULT_DATA = {
+            herName: "هَـنَـاء",
+            hisName: "عَـزِيـز",
+            passcode: "02122026",
+            hint: "تَـارِيـخْ تَـعَـارُفْـنَـا 💖 (يَـوْمْ شَـهْـرْ عَـامْ)",
+            startDate: "2026-12-02",
+            welcomeMsg: "يَـا هَـنَـاء، عْـمَـلْـتْـلِـكْ البْـلَاصَـة الصّْـغِـيرَة هَـاذِي بَـاشْ تَـبْـقَـى دِيمَـا تْـفَـكِّـرْكْ قَـدَّاشْ عَـزِيـزْ يْـحِـبِّـكْ، وَ قَـدَّاشْ وُجُـودِكْ فِـي حْـيَـاتِـي بَـدَّلْ كُـلّ شَـيّْ لِـلْـأَحْـسَـنْ. إِنْـتِ أَحْـلَـى صُـدْفَـة صَـارِتْـلِـي نْـهَـارْ 02/12/2026، وَ أَغْـلَـى حَـاجَـة نِـمْلِـكْـهَـا يَـا ✨️عَـنِـيـاااااا✨️.",
+            timeline: [
+                {
+                    date: "♡ 02 / 12 / 2026 ♡",
+                    title: "꧁༺ أَحْـلَـى صُـدْفَـة فِـي حْـيَـاتِـي ✨ ༻꧂",
+                    short: "نْـهَـارْ تْـعَـرَّفْ عَـزِيـزْ عْـلَـى هَـنَـاء وَ تْـبَـدْلِـتْ حْـيَـاتِـي..",
+                    details: "نْـهَـارْ 02/12/2026 كَـانْ أَحْـلَـى نْـهَـارْ فِـي حْـيَـاة عَـزِيـزْ. مَـا كُـنْـتِـشْ نِـتْـصَـوَّرْ إِنَّـو صُـدْفَـة صْـغِـيرَة بَـاشْ تْـخَـلِّـيكْ أَهَـمْ إِنْـسَـانَـة فِـي دِنْـيِـتِـي وَ تْـوَلِّـي إِنْـتِ يَـا هَـنَـاء ✨️عَـنِـيـاااااا✨️ الِّـي نْـشُـوفْ بِـيـهَـا."
+                },
+                {
+                    date: "★ أَوَّلْ حْـكَـايَـة وَ ضَـحْـكَة ★",
+                    title: "꧁༺ أَوَّلْ ضَـحْـكَة مِـنْ الْـقَـلْـبْ 😊 ༻꧂",
+                    short: "وَقْـتْ عْـرَفْـتْ إِنَّـكْ إِنْـتِ فَـرْحِـتِـي..",
+                    details: "ضَـحْـكِـتِـكْ يَـا هَـنَـاء هِـيَـا أَحْـلَـى صُـوتْ نِـسْـمَـعْـو فِـي نْـهَـارِي. وَقْـتْ نْـشُـوفِـكْ فَـرْحَـانَـة، نِـنْـسَـى أَيّْ تَـعَـبْ وَلاَّ قْـلَـقْ فِـي هَـالدُّنْـيَـا."
+                },
+                {
+                    date: "★ أَحْـلَـى أَوْقَـاتْـنَـا ★",
+                    title: "꧁༺ الْـوَقْـتْ مْـعَـاكْ يِـتْـعَـدَّى فِـي رَمْـشَـة عَـيْـنْ ☕ ༻꧂",
+                    short: "مْـعَـاكْ إِنْـتِ عْـرَفْـتْ مَـعْـنَـى الْـحُـبّْ الْـحْـقِـيـقِـي..",
+                    details: "كُـلّ دْقِـيـقَـة نَـحْـكِـي فِـيـهَـا مْـعَـاكْ نْـحِـسّْ بِـرَاحَـة غْـرِيبَـة وَ سَـعَـادَة مَـا تِـتْـوِصِّـفْـشْ. رَبِّـي يْـخَـلِّـيكْ لِـيَّـا دِيمَـا يَـا رُوحِـي."
+                },
+                {
+                    date: "∞ الْـيُـومْ وَ لِـلْـأَبَـدْ ∞",
+                    title: "꧁༺ عَـزِيـز ❤️ هَـنَـاء لِـلْـأَبَـدْ ༻꧂",
+                    short: "وَ حْـكَـايِـتْـنَـا مَـازَالِـتْ فِـي أَوَّلْـهَـا..",
+                    details: "كُـلّ يُـومْ يْـزِيدْ حُـبِّـي لِـيكْ أَكْـثَـرْ مِـنْ الِّـي قَـبْـلُـو. رَبِّـي يْـخَـلِّـيكْ لِـيَّـا يَـا ✨️عَـنِـيـاااااا✨️ وَ نْـعِـيشُـوا مْـعَـا بْـعَـضْـنَـا أَحْـلَـى أَيَّـامْ عُـمْرْنَـا."
+                }
+            ],
+            letters: [
+                {
+                    icon: "💌",
+                    title: "وَقْـتْ تِـتْـوَحَّـشْـنِـي بَـرْشَـا 💌",
+                    body: "يَـا هَـنَـاء، يَـا ✨️عَـنِـيـاااااا✨️، حَـتَّـى كِـي نْـكُـونُـوا بْـعَـادْ عْـلَـى بْـعَـضْـنَـا بِـالْـمَـسَـافَـة، إِنْـتِ دِيمَـا سَـاكْـنَـة فِـي قَـلْـبْ عَـزِيـزْ وَ فِـي بَـالُـو فِـي كُـلّ ثَـنْـيَـة.\n\nغَـمِّـضْ عَـيْـنِـيكْ شْـوَيَّـة وَ تْـفَـكَّـرْ أَحْـلَـى لَـحْـظَـة عِـشْـنَـاهَـا مْـعَـا بْـعَـضْـنَـا، وَ ابْـعَـثْـلِـي مِـيسَـاجْ تَـوَّاة خَـاطِـرْ أَكِـيدْ أَنَـا زَادَة مِـتْـوَحِّـشِـكْ بَـرْشَـا! ❤️\n\n— حْـبِـيبِـكْ الِّـي يْـعَـشْـقِـكْ • عَـزِيـز ❤️"
+                },
+                {
+                    icon: "🫂",
+                    title: "وَقْـتْ تْـكُـونْ مِـتْـقَـلْـقَـة شْـوَيَّـة 🫂",
+                    body: "خُـوذْ نَـفَـسْ عَـمِـيقْ يَـا رُوحِـي.. مَـهْـمَـا كَـانِـتْ الْـحَـاجَـة الِّـي مْـقَـلْـقَـتِـكْ تَـوَّاة، رَاهِـي فَـتْـرَة وَ تِـتْـعَـدَّى.\n\nتْـفَـكَّـرْ دِيمَـا إِنَّـكْ قْـوِيَّـة، وَ إِنَّـكْ مَـشْ وَحْـدِكْ. عَـزِيـزْ دِيمَـا فِـي ظَـهْـرِكْ وَ سَـنَـدِكْ فِـي كُـلّ وَقْـتْ. نْـحِـبِّـكْ بَـرْشَـا يَـا هَـنَـاء وَ مَـا نْـحِـبِّـشْ نْـشُـوفِـكْ مِـتْـغَـشِّـشَـة أَبَـدًا 🌹\n\n— حْـبِـيبِـكْ الِّـي يْـعَـشْـقِـكْ • عَـزِيـز ❤️"
+                },
+                {
+                    icon: "😊",
+                    title: "وَقْـتْ تْـحِـبّْ تَـضْـحَـكْ مِـنْ قَـلْـبِـكْ 😊",
+                    body: "تَـعْـرِفْ إِنَّـو ابْـتِـسَـامْـتِـكْ تِـسْـوَى الدُّنْـيَـا وَ مَـا فِـيـهَـا؟\n\nحَـبِّـيـتْ نْـفَـكِّـرْكْ إِنَّـكْ أَحْـلَـى، أَلْـطَـفْ، وَ أَحَـنّْ إِنْـسَـانَـة شَـافِـتْـهَـا عَـيْـنِـي. اُضْـحَـكْ تَـوَّاة خَـاطِـرْ ضَـحْـكِـتِـكْ تْـرُدّْلِـي الرُّوحْ يَـا ✨️عَـنِـيـاااااا✨️! ✨\n\n— حْـبِـيبِـكْ الِّـي يْـعَـشْـقِـكْ • عَـزِيـز ❤️"
+                }
+            ],
+            bucketList: [
+                { text: "نَـحْـتَـفْـلُـوا دِيمَـا بِـذِكْـرَى 02/12 مْـعَـا بْـعَـضْـنَـا 🎂", done: true },
+                { text: "نَـشْـرْبُـوا قَـهْـوَة الصّْـبَـاحْ مْـعَـا بْـعَـضْـنَـا فِـي بْـلَاصَـة هَـادْيَـة ☕", done: false },
+                { text: "نِـمْـشِـيو لِـلْـبَـحَـرْ وَقْـتْ الْـغُـرُوبْ وَ نَـحْـكِـيو بِـسْـوَايِـعْ 🌅", done: false },
+                { text: "نْـسَـافْـرُوا مْـعَـا بْـعَـضْـنَـا لِـبْـلَاصَـة جْـدِيدَة نْـحِـبُّـوهَـا ✈️", done: false }
+            ]
+        };
+
+        // تحميل البيانات من localStorage (مفتاح v5 خاص بالنسخة العربية المزخرفة)
+        let appData = loadAppData();
+        let counterInterval = null;
+        let whisperIndex = 0;
+
+        // همسات الحب المزخرفة عند النقر على الفازا
+        const COUPLE_WHISPERS = [
+            "نْـحِـبِّـكْ بَـرْشَـا يَـا ✨️عَـنِـيـاااااا✨️ ❤️",
+            "رَبِّـي يْـخَـلِّـيكْ لِـيَّـا دِيمَـا يَـا رُوحِـي 💞",
+            "إِنْـتِ أَحْـلَـى حَـاجَـة صَـارِتْـلِـي فِـي حْـيَـاتِـي ✨",
+            "عَـزِيـزْ وَ هَـنَـاء لِـلْـأَبَـدْ ∞ 💖",
+            "نِـتْـوَحِّـشِـكْ فِـي كُـلّ ثَـنْـيَـة يَـا قَـلْـبِـي 🥰"
+        ];
+
+        function loadAppData() {
+            try {
+                const saved = localStorage.getItem("romantic_site_data_v5");
+                if (saved) {
+                    return { ...DEFAULT_DATA, ...JSON.parse(saved) };
+                }
+            } catch (e) {
+                console.warn("Could not read localStorage", e);
+            }
+            return JSON.parse(JSON.stringify(DEFAULT_DATA));
+        }
+
+        function persistAppData() {
+            try {
+                localStorage.setItem("romantic_site_data_v5", JSON.stringify(appData));
+            } catch (e) {
+                console.warn("Could not save to localStorage", e);
+            }
+        }
+
+        // تهيئة الصفحة عند التحميل
+        window.addEventListener("DOMContentLoaded", () => {
+            createFloatingHearts();
+            renderAllContent();
+            startLoveCounter();
+        });
+
+        // إنشاء قلوب عائمة باللون الروز في الخلفية
+        function createFloatingHearts() {
+            const container = document.getElementById("hearts-container");
+            const symbols = ["💖", "💗", "🌸", "✨", "💕"];
+            for (let i = 0; i < 18; i++) {
+                const heart = document.createElement("div");
+                heart.className = "floating-heart select-none";
+                heart.textContent = symbols[i % symbols.length];
+                heart.style.left = `${Math.random() * 100}vw`;
+                heart.style.fontSize = `${14 + Math.random() * 18}px`;
+                heart.style.animationDuration = `${11 + Math.random() * 13}s`;
+                heart.style.animationDelay = `${Math.random() * 10}s`;
+                container.appendChild(heart);
+            }
+        }
+
+        // فتح بوابة الدخول وتشغيل أنيميشن انفجار القلب
+        function handleUnlock(event) {
+            event.preventDefault();
+            const input = document.getElementById("passcode-input");
+            const errorMsg = document.getElementById("lock-error");
+            const lockCard = document.getElementById("lock-card");
+            const entered = input.value.trim().toLowerCase();
+            const target = appData.passcode.trim().toLowerCase();
+
+            if (entered === target) {
+                errorMsg.classList.add("hidden");
+                const lockScreen = document.getElementById("lock-screen");
+                lockScreen.classList.add("opacity-0", "pointer-events-none");
+
+                // تشغيل غناية الحب الرومنسية أوتوماتيكياً عند فتح القفل
+                startRomanticSong();
+
+                setTimeout(() => {
+                    lockScreen.classList.add("hidden");
+                    triggerHeartExplosion(true);
+                }, 400);
+            } else {
+                errorMsg.classList.remove("hidden");
+                lockCard.classList.remove("animate-shake");
+                void lockCard.offsetWidth;
+                lockCard.classList.add("animate-shake");
+            }
+        }
+
+        // =====================================================================
+        // أنيميشن القلب اللي يكبر وينفجر وتظهر كلمة ✨️عَـنِـيـاااااا✨️
+        // =====================================================================
+        function triggerHeartExplosion(isInitialUnlock = false) {
+            const overlay = document.getElementById("explosion-overlay");
+            const heartEl = document.getElementById("exploding-heart");
+            const shockwaveEl = document.getElementById("shockwave-el");
+            const revealEl = document.getElementById("aynaya-reveal");
+            const mainContent = document.getElementById("main-content");
+
+            overlay.classList.remove("hidden", "opacity-0");
+            overlay.classList.add("flex");
+            heartEl.classList.remove("hidden", "heart-explode-anim");
+            shockwaveEl.classList.add("hidden");
+            shockwaveEl.classList.remove("shockwave-ring");
+            revealEl.classList.add("hidden");
+            revealEl.classList.remove("reveal-text-anim");
+
+            void heartEl.offsetWidth;
+            heartEl.classList.add("heart-explode-anim");
+
+            // لحظة انفجار القلب
+            setTimeout(() => {
+                heartEl.classList.add("hidden");
+                shockwaveEl.classList.remove("hidden");
+                shockwaveEl.classList.add("shockwave-ring");
+
+                launchRoseParticles();
+
+                revealEl.classList.remove("hidden");
+                revealEl.classList.add("reveal-text-anim");
+            }, 1050);
+
+            // إغلاق شاشة الانفجار والانتقال للموقع الرئيسي
+            setTimeout(() => {
+                overlay.classList.add("transition-opacity", "duration-700", "opacity-0");
+                setTimeout(() => {
+                    overlay.classList.add("hidden");
+                    overlay.classList.remove("flex", "opacity-0");
+
+                    if (isInitialUnlock) {
+                        mainContent.classList.remove("hidden");
+                        requestAnimationFrame(() => {
+                            mainContent.classList.remove("opacity-0");
+                        });
+                    }
+                }, 700);
+            }, 3400);
+        }
+
+        // رسم جزيئات وقلوب روز متفجرة على Canvas متجاوب
+        function launchRoseParticles() {
+            const canvas = document.getElementById("explosion-canvas");
+            const ctx = canvas.getContext("2d");
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+
+            const centerX = canvas.width / 2;
+            const centerY = canvas.height / 2;
+            const colors = ["#fdf2f8", "#fce7f3", "#fbcfe8", "#f472b6", "#ec4899", "#ffffff"];
+            const emojis = ["💖", "💗", "✨", "🌸", "❤️"];
+            const particles = [];
+
+            for (let i = 0; i < 85; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = 3 + Math.random() * 11;
+                particles.push({
+                    x: centerX,
+                    y: centerY,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    size: 10 + Math.random() * 18,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    emoji: Math.random() > 0.35 ? emojis[Math.floor(Math.random() * emojis.length)] : null,
+                    alpha: 1,
+                    decay: 0.012 + Math.random() * 0.012,
+                    gravity: 0.08
+                });
+            }
+
+            function animateParticles() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                let active = false;
+
+                for (const p of particles) {
+                    if (p.alpha <= 0) continue;
+                    active = true;
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.vy += p.gravity;
+                    p.vx *= 0.98;
+                    p.alpha -= p.decay;
+
+                    ctx.save();
+                    ctx.globalAlpha = Math.max(0, p.alpha);
+                    if (p.emoji) {
+                        ctx.font = `${p.size}px sans-serif`;
+                        ctx.textAlign = "center";
+                        ctx.textBaseline = "middle";
+                        ctx.fillText(p.emoji, p.x, p.y);
+                    } else {
+                        ctx.fillStyle = p.color;
+                        ctx.beginPath();
+                        ctx.arc(p.x, p.y, p.size / 3, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                    ctx.restore();
+                }
+
+                if (active) {
+                    requestAnimationFrame(animateParticles);
+                } else {
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                }
+            }
+
+            animateParticles();
+        }
+
+        // تفاعل الفازا الخاصة بـ عَـزِيـز ❤️ هَـنَـاء عند النقر عليها
+        function celebrateCoupleBadge(event) {
+            const whisperEl = document.getElementById("couple-whisper");
+            whisperEl.textContent = COUPLE_WHISPERS[whisperIndex % COUPLE_WHISPERS.length];
+            whisperIndex++;
+
+            const rect = event.currentTarget.getBoundingClientRect();
+            const originX = event.clientX || (rect.left + rect.width / 2);
+            const originY = event.clientY || (rect.top + rect.height / 2);
+            const miniHearts = ["💖", "💗", "✨", "❤️", "🌸"];
+
+            for (let i = 0; i < 14; i++) {
+                const spark = document.createElement("span");
+                spark.textContent = miniHearts[i % miniHearts.length];
+                spark.style.position = "fixed";
+                spark.style.left = `${originX}px`;
+                spark.style.top = `${originY}px`;
+                spark.style.fontSize = `${14 + Math.random() * 12}px`;
+                spark.style.pointerEvents = "none";
+                spark.style.zIndex = "60";
+                spark.style.transition = "transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.9s ease-out";
+                document.body.appendChild(spark);
+
+                const angle = (Math.PI * 2 * i) / 14 + (Math.random() * 0.4);
+                const distance = 50 + Math.random() * 85;
+                const dx = Math.cos(angle) * distance;
+                const dy = Math.sin(angle) * distance - 25;
+
+                requestAnimationFrame(() => {
+                    spark.style.transform = `translate(${dx}px, ${dy}px) scale(1.2)`;
+                    spark.style.opacity = "0";
+                });
+
+                setTimeout(() => spark.remove(), 950);
+            }
+        }
+
+        // عرض كل النصوص والبطاقات
+        function renderAllContent() {
+            const herName = appData.herName || "هَـنَـاء";
+            const hisName = appData.hisName || "عَـزِيـز";
+
+            document.getElementById("lock-her-name").textContent = herName;
+            document.getElementById("lock-hint").textContent = appData.hint;
+            document.getElementById("hero-her-name").textContent = herName;
+            document.getElementById("badge-his-name").textContent = `꧁༺ ${hisName}`;
+            document.getElementById("badge-her-name").textContent = `${herName} ༻꧂`;
+            document.getElementById("footer-her-name").textContent = herName;
+            document.getElementById("footer-his-name").textContent = hisName;
+            document.getElementById("hero-welcome-msg").textContent = appData.welcomeMsg;
+            document.getElementById("start-date-display").textContent = `♡ بِـدَايَـة حْـكَـايِـتْـنَـا : ${formatDisplayDate(appData.startDate)} ♡`;
+
+            renderTimeline();
+            renderEnvelopes();
+            renderBucketList();
+        }
+
+        // تنسيق التاريخ بشكل JJ / MM / AAAA
+        function formatDisplayDate(dateStr) {
+            if (!dateStr) return "02 / 12 / 2026";
+            const parts = dateStr.split("-");
+            if (parts.length === 3) {
+                return `${parts[2]} / ${parts[1]} / ${parts[0]}`;
+            }
+            return dateStr;
+        }
+
+        // عداد الأيام والساعات والدقائق والثواني
+        function startLoveCounter() {
+            if (counterInterval) clearInterval(counterInterval);
+
+            function updateCounter() {
+                const start = new Date(appData.startDate + "T00:00:00");
+                const now = new Date();
+                let diff = Math.max(0, now - start);
+
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const minutes = Math.floor((diff / 1000 / 60) % 60);
+                const seconds = Math.floor((diff / 1000) % 60);
+
+                document.getElementById("count-days").textContent = days;
+                document.getElementById("count-hours").textContent = hours;
+                document.getElementById("count-minutes").textContent = minutes;
+                document.getElementById("count-seconds").textContent = seconds;
+            }
+
+            updateCounter();
+            counterInterval = setInterval(updateCounter, 1000);
+        }
+
+        // عرض خط الزمن التفاعلي
+        function renderTimeline() {
+            const container = document.getElementById("timeline-list");
+            container.innerHTML = "";
+
+            appData.timeline.forEach((item, index) => {
+                const card = document.createElement("div");
+                card.className = "glass-card rounded-2xl p-5 shadow-md hover:shadow-lg transition-all cursor-pointer border-r-4 border-r-burgundy";
+                card.onclick = () => {
+                    const detailEl = document.getElementById(`timeline-detail-${index}`);
+                    const arrowEl = document.getElementById(`timeline-arrow-${index}`);
+                    detailEl.classList.toggle("hidden");
+                    arrowEl.classList.toggle("rotate-180");
+                };
+
+                card.innerHTML = `
+                    <div class="flex items-center justify-between gap-3">
+                        <div>
+                            <span class="text-xs font-bold text-roseGold">${item.date}</span>
+                            <h3 class="font-fancy text-xl sm:text-2xl text-deepRose mt-0.5">${item.title}</h3>
+                            <p class="text-xs text-deepText/80 mt-1 font-semibold">${item.short}</p>
+                        </div>
+                        <span id="timeline-arrow-${index}" class="text-burgundy text-sm transition-transform duration-300">▼</span>
+                    </div>
+                    <div id="timeline-detail-${index}" class="hidden mt-4 pt-3 border-t border-roseSoft text-xs sm:text-sm text-deepText leading-relaxed font-medium">
+                        ${item.details}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // عرض ظروف الرسائل
+        function renderEnvelopes() {
+            const grid = document.getElementById("envelopes-grid");
+            grid.innerHTML = "";
+
+            appData.letters.forEach((letter, index) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.onclick = () => openLetterModal(index);
+                btn.className = "envelope-card glass-card rounded-3xl p-6 text-center shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center gap-3 group border border-roseSoft";
+
+                btn.innerHTML = `
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-blush to-roseSoft flex items-center justify-center text-3xl group-hover:scale-110 transition-transform shadow-sm">
+                        ${letter.icon}
+                    </div>
+                    <h3 class="font-fancy text-lg sm:text-xl text-deepRose leading-snug">${letter.title}</h3>
+                    <span class="text-xs text-burgundy font-bold group-hover:underline">اُدْخُـلْ الظَّـرْفْ ✨</span>
+                `;
+                grid.appendChild(btn);
+            });
+        }
+
+        // فتح نافذة قراءة الرسالة
+        function openLetterModal(index) {
+            const letter = appData.letters[index];
+            if (!letter) return;
+
+            document.getElementById("modal-letter-icon").textContent = letter.icon;
+            document.getElementById("modal-letter-title").textContent = letter.title;
+            document.getElementById("modal-letter-body").textContent = letter.body;
+
+            const modal = document.getElementById("letter-modal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeLetterModal() {
+            const modal = document.getElementById("letter-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        // قائمة الأحلام المستقبلية
+        function renderBucketList() {
+            const listEl = document.getElementById("bucket-list");
+            listEl.innerHTML = "";
+
+            appData.bucketList.forEach((wish, index) => {
+                const li = document.createElement("li");
+                li.className = "flex items-center justify-between gap-3 bg-white p-3.5 rounded-2xl border border-roseSoft hover:border-roseBright transition-colors shadow-sm";
+
+                li.innerHTML = `
+                    <button type="button" onclick="toggleBucketItem(${index})" class="flex items-center gap-3 text-right flex-1">
+                        <span class="w-6 h-6 rounded-full flex items-center justify-center border-2 ${wish.done ? 'bg-burgundy border-burgundy text-white' : 'border-roseGold text-transparent'} text-xs transition-colors shrink-0">
+                            ✓
+                        </span>
+                        <span class="text-xs sm:text-sm ${wish.done ? 'line-through text-deepText/50' : 'text-deepText font-semibold'}">
+                            ${wish.text}
+                        </span>
+                    </button>
+                    <button type="button" onclick="deleteBucketItem(${index})" title="فسّخ" class="text-xs text-roseGold hover:text-red-600 px-2 py-1 font-bold">
+                        ✕
+                    </button>
+                `;
+                listEl.appendChild(li);
+            });
+        }
+
+        function toggleBucketItem(index) {
+            appData.bucketList[index].done = !appData.bucketList[index].done;
+            persistAppData();
+            renderBucketList();
+        }
+
+        function addBucketItem(event) {
+            event.preventDefault();
+            const input = document.getElementById("new-wish-input");
+            const text = input.value.trim();
+            if (!text) return;
+
+            appData.bucketList.push({ text, done: false });
+            input.value = "";
+            persistAppData();
+            renderBucketList();
+            showToast("تْـزَادِتْ أُمْنِـيَـة جْـدِيدَة لِـلِّـيسْـتْ ✨");
+        }
+
+        function deleteBucketItem(index) {
+            appData.bucketList.splice(index, 1);
+            persistAppData();
+            renderBucketList();
+        }
+
+        // =====================================================================
+        // نافذة التعديل والتخصيص (Customization Modal)
+        // =====================================================================
+        function openCustomizeModal() {
+            document.getElementById("edit-her-name").value = appData.herName;
+            document.getElementById("edit-his-name").value = appData.hisName || "عَـزِيـز";
+            document.getElementById("edit-passcode").value = appData.passcode;
+            document.getElementById("edit-hint").value = appData.hint;
+            document.getElementById("edit-start-date").value = appData.startDate;
+            document.getElementById("edit-welcome-msg").value = appData.welcomeMsg;
+
+            document.getElementById("edit-letter-0").value = appData.letters[0]?.body || "";
+            document.getElementById("edit-letter-1").value = appData.letters[1]?.body || "";
+            document.getElementById("edit-letter-2").value = appData.letters[2]?.body || "";
+
+            const modal = document.getElementById("customize-modal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeCustomizeModal() {
+            const modal = document.getElementById("customize-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function saveCustomization(event) {
+            event.preventDefault();
+            appData.herName = document.getElementById("edit-her-name").value.trim() || "هَـنَـاء";
+            appData.hisName = document.getElementById("edit-his-name").value.trim() || "عَـزِيـز";
+            appData.passcode = document.getElementById("edit-passcode").value.trim() || "02122026";
+            appData.hint = document.getElementById("edit-hint").value.trim();
+            appData.startDate = document.getElementById("edit-start-date").value || "2026-12-02";
+            appData.welcomeMsg = document.getElementById("edit-welcome-msg").value.trim();
+
+            if (appData.letters[0]) appData.letters[0].body = document.getElementById("edit-letter-0").value;
+            if (appData.letters[1]) appData.letters[1].body = document.getElementById("edit-letter-1").value;
+            if (appData.letters[2]) appData.letters[2].body = document.getElementById("edit-letter-2").value;
+
+            persistAppData();
+            renderAllContent();
+            startLoveCounter();
+            closeCustomizeModal();
+            showToast("تْـخَـبَّـى بِـالْـحُـبّْ ❤️");
+        }
+
+        function resetToDefaults() {
+            appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+            persistAppData();
+            renderAllContent();
+            startLoveCounter();
+            closeCustomizeModal();
+            showToast("رْجَـعْ الأَصْـلِـي ✨");
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById("toast");
+            toast.textContent = msg;
+            toast.classList.remove("opacity-0");
+            setTimeout(() => {
+                toast.classList.add("opacity-0");
+            }, 2600);
+        }
+
+        // =====================================================================
+        // مشغل غناية الحب الرومنسية (بيانو + Synth Pad بالـ Web Audio API + دعم MP3)
+        // =====================================================================
+        let audioCtx = null;
+        let masterGain = null;
+        let isSongPlaying = false;
+        let melodyInterval = null;
+        let melodyStep = 0;
+        let customAudioEl = null;
+        let usingCustomAudio = false;
+        let currentVolume = 0.7;
+
+        // تتابع كوردات بالاد رومنسي حالم: Cmaj7 -> Am7 -> Fmaj7 -> G6
+        const ROMANTIC_CHORDS = [
+            {
+                pad: [130.81, 196.00, 246.94, 329.63],
+                arp: [523.25, 659.25, 783.99, 987.77, 783.99, 659.25, 587.33, 659.25]
+            },
+            {
+                pad: [110.00, 164.81, 220.00, 329.63],
+                arp: [493.88, 523.25, 659.25, 783.99, 659.25, 523.25, 493.88, 440.00]
+            },
+            {
+                pad: [87.31, 174.61, 220.00, 261.63],
+                arp: [440.00, 523.25, 659.25, 783.99, 880.00, 783.99, 659.25, 523.25]
+            },
+            {
+                pad: [98.00, 196.00, 246.94, 329.63],
+                arp: [493.88, 587.33, 659.25, 783.99, 659.25, 587.33, 493.88, 392.00]
+            }
+        ];
+
+        function initWebAudio() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                masterGain = audioCtx.createGain();
+                masterGain.gain.setValueAtTime(currentVolume, audioCtx.currentTime);
+                masterGain.connect(audioCtx.destination);
+            }
+            if (audioCtx.state === "suspended") {
+                audioCtx.resume();
+            }
+        }
+
+        // عزف كورد دافئ ناعم في الخلفية (Warm Synth Pad)
+        function playWarmPadChord(frequencies, durationSec) {
+            if (!audioCtx || !masterGain) return;
+            const now = audioCtx.currentTime;
+
+            frequencies.forEach((freq) => {
+                const osc = audioCtx.createOscillator();
+                const filter = audioCtx.createBiquadFilter();
+                const padGain = audioCtx.createGain();
+
+                osc.type = "triangle";
+                osc.frequency.setValueAtTime(freq, now);
+
+                filter.type = "lowpass";
+                filter.frequency.setValueAtTime(520, now);
+
+                padGain.gain.setValueAtTime(0.0001, now);
+                padGain.gain.linearRampToValueAtTime(0.045, now + 0.8);
+                padGain.gain.setValueAtTime(0.04, now + durationSec - 1.0);
+                padGain.gain.exponentialRampToValueAtTime(0.0001, now + durationSec);
+
+                osc.connect(filter);
+                filter.connect(padGain);
+                padGain.connect(masterGain);
+
+                osc.start(now);
+                osc.stop(now + durationSec + 0.05);
+            });
+        }
+
+        // عزف نغمة بيانو عاطفية رقيقة (Delicate Piano Note)
+        function playPianoNote(freq) {
+            if (!audioCtx || !masterGain) return;
+            const now = audioCtx.currentTime;
+
+            const osc1 = audioCtx.createOscillator();
+            const osc2 = audioCtx.createOscillator();
+            const noteGain = audioCtx.createGain();
+
+            osc1.type = "sine";
+            osc1.frequency.setValueAtTime(freq, now);
+
+            osc2.type = "triangle";
+            osc2.frequency.setValueAtTime(freq * 2, now);
+
+            const subGain = audioCtx.createGain();
+            subGain.gain.setValueAtTime(0.12, now);
+
+            noteGain.gain.setValueAtTime(0.0001, now);
+            noteGain.gain.linearRampToValueAtTime(0.14, now + 0.035);
+            noteGain.gain.exponentialRampToValueAtTime(0.035, now + 0.55);
+            noteGain.gain.exponentialRampToValueAtTime(0.0001, now + 1.85);
+
+            osc1.connect(noteGain);
+            osc2.connect(subGain);
+            subGain.connect(noteGain);
+            noteGain.connect(masterGain);
+
+            osc1.start(now);
+            osc2.start(now);
+            osc1.stop(now + 1.9);
+            osc2.stop(now + 1.9);
+        }
+
+        function startRomanticSong() {
+            if (isSongPlaying) return;
+
+            if (usingCustomAudio && customAudioEl) {
+                customAudioEl.volume = currentVolume;
+                customAudioEl.play().then(() => {
+                    isSongPlaying = true;
+                    updatePlayerUI(true);
+                }).catch(() => {});
+                return;
+            }
+
+            try {
+                initWebAudio();
+                isSongPlaying = true;
+                updatePlayerUI(true);
+
+                const stepDurationMs = 520;
+                const playStep = () => {
+                    if (!isSongPlaying) return;
+                    const chordIndex = Math.floor(melodyStep / 8) % ROMANTIC_CHORDS.length;
+                    const noteIndex = melodyStep % 8;
+                    const currentChord = ROMANTIC_CHORDS[chordIndex];
+
+                    if (noteIndex === 0) {
+                        playWarmPadChord(currentChord.pad, (stepDurationMs * 8) / 1000);
+                    }
+
+                    playPianoNote(currentChord.arp[noteIndex]);
+                    melodyStep++;
+                };
+
+                playStep();
+                melodyInterval = setInterval(playStep, stepDurationMs);
+            } catch (e) {
+                console.warn("Audio playback blocked", e);
+            }
+        }
+
+        function pauseRomanticSong() {
+            isSongPlaying = false;
+            if (melodyInterval) {
+                clearInterval(melodyInterval);
+                melodyInterval = null;
+            }
+            if (customAudioEl && !customAudioEl.paused) {
+                customAudioEl.pause();
+            }
+            updatePlayerUI(false);
+        }
+
+        function toggleRomanticSong() {
+            if (isSongPlaying) {
+                pauseRomanticSong();
+            } else {
+                startRomanticSong();
+            }
+        }
+
+        function updatePlayerUI(playing) {
+            const playBtn = document.getElementById("player-play-btn");
+            const eq = document.getElementById("eq-visualizer");
+            const sub = document.getElementById("song-subtitle-display");
+
+            if (playing) {
+                playBtn.textContent = "⏸️";
+                eq.classList.remove("eq-paused");
+                if (!usingCustomAudio) {
+                    sub.textContent = "🎶 تَـخْـدِمْ تَـوَّاة • لَـحْـن بَـيَـانُـو رُومَـنْـسِـي";
+                } else {
+                    sub.textContent = "🎶 تَـخْـدِمْ تَـوَّاة • MP3 سْـبِـيسِـيَـالْ";
+                }
+            } else {
+                playBtn.textContent = "▶️";
+                eq.classList.add("eq-paused");
+                sub.textContent = "مُـتَـوَقِّـفْ • انْـزِلْ ▶️ بَـاشْ تْـكَـمِّـلْ";
+            }
+        }
+
+        function updateSongVolume(val) {
+            currentVolume = parseFloat(val);
+            if (masterGain && audioCtx) {
+                masterGain.gain.setValueAtTime(currentVolume, audioCtx.currentTime);
+            }
+            if (customAudioEl) {
+                customAudioEl.volume = currentVolume;
+            }
+        }
+
+        function handleCustomAudioUpload(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+
+            pauseRomanticSong();
+            const fileUrl = URL.createObjectURL(file);
+
+            if (!customAudioEl) {
+                customAudioEl = new Audio();
+                customAudioEl.loop = true;
+            }
+            customAudioEl.src = fileUrl;
+            customAudioEl.volume = currentVolume;
+            usingCustomAudio = true;
+
+            const cleanName = file.name.replace(/\.[^/.]+$/, "");
+            document.getElementById("song-title-display").textContent = `🎵 ${cleanName} 💕`;
+            showToast("تْـبَـدْلِـتْ الْـغُـنَـايَـة بِـالْـحُـبّْ 🎶❤️");
+            startRomanticSong();
+        }
+    </script>
+</body>
+</html>
